@@ -2,7 +2,7 @@
 
 ### CNT3004 — Project by Mason Lucier, Noah Nguyen, Richard Toms
 
-A secure file-sharing system. A Python server runs on a Google Cloud VM, and a Python client on your own computer connects to it over an encrypted (TLS) connection to upload, download, list, and delete files. The server logs the speed of every transfer so you can analyze network performance afterward. Our group would also like to state that this file was made with formatting help of AI. 
+A secure file-sharing system. A Python server runs on a Google Cloud VM, and a Python client on your own computer connects to it over an encrypted (TLS) connection to upload, download, list, and delete files. The server logs the speed of every transfer so you can analyze network performance afterward. Our group would also like to state that this file was made with formatting help of AI. AI was also used to assist with coding, felt like it would be smart to state this inside the github repo aswell. 
 
 ---
 
