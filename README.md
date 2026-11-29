@@ -26,7 +26,7 @@ Enter and confirm a password when prompted. The password is not stored in the fi
 ```bash
 python server.py --host 0.0.0.0 --port 5001
 ```
-
+Host.0.0.0.0 is going to be the external IP address of the VM instance
 Allow inbound TCP traffic to port 5001 in the VM firewall / cloud firewall, and restrict the source IP ranges to your client machines where possible.
 
 ## 3. Connect from a client
